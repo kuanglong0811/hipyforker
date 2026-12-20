@@ -718,7 +718,20 @@
             "key": "瓜子影视",
             "name": "🍉瓜子影视",
             "type": 3,
-            "api": "csp_Gz360"
+            "api": "csp_Gz360",
+            "ext": {
+                "site": [
+                    "https://sdapi.wjwyms.com",
+                    "https://apinew.uozvr.com",
+                    "https://api.w32z7vtd.com",
+                    "https://apinew.qksov.com",
+                    "https://apinew.qwepe.com",
+                    "https://gzapi.45366fut.com",
+                    "https://gzapi.n55zw7th.com",
+                    "https://gzapi.tt9butrf.com",
+                    "https://gzapi.unggfd5u.com"
+                ]
+            }
         },
         {
             "key": "66影视",
@@ -757,10 +770,22 @@
             "api": "./py/嘀嗒影视.py"
         },
         {
+            "key": "网飞猫",
+            "name": "🐈网飞猫",
+            "type": 3,
+            "api": "./py/网飞猫.py"
+        },
+        {
             "key": "番茄酱影视",
             "name": "🍅番茄酱影视",
             "type": 3,
             "api": "./py/番茄酱影视.py"
+        },
+        {
+            "key": "剧场TV",
+            "name": "🍊剧场TV",
+            "type": 3,
+            "api": "./py/剧场TV.py"
         },
         {
             "key": "不卡影视",
@@ -797,30 +822,6 @@
             "name": "💶华数影视",
             "type": 3,
             "api": "./py/华数TV.py"
-        },
-        {
-            "key": "wstv",
-            "name": "🍵威视影视",
-            "type": 3,
-            "api": "./py/威视TV.py"
-        },
-        {
-            "key": "韩国电影网",
-            "name": "🍊韩国电影网",
-            "type": 3,
-            "api": "./py/韩国电影网.py"
-        },
-        {
-            "key": "cjjh",
-            "name": "🐝采集聚合",
-            "type": 3,
-            "api": "./py/采集聚合.py"
-        },
-        {
-            "key": "影视大全2",
-            "name": "🍊影视大全2",
-            "type": 3,
-            "api": "./py/影视大全.py"
         },
         {
             "key": "一起影视",
@@ -1397,7 +1398,7 @@
             "type": 3,
             "api": "csp_AppV7",
             "ext": {
-                "host": "http://app2.dsx.ac/ndsx.php",
+                "host": "http://appp.dsx.ac/ndsx.php",
                 "version": "4.0.6",
                 "version_number": "4006",
                 "pk_id": "com.qdsj.zxt.hzjc",
