@@ -111,6 +111,117 @@ var index_config_default = {
   duse: {
     urls: ["https://www.duse0.com", "https://www.duse1.com", "https://www.duse2.com", "https://www.duse3.com", "https://www.duse4.com"]
   },
+  ppnix: {
+    urls: ["https://www.ppnix.com"]
+  },
+  mogo: {
+    urls: ["https://www.5o5k.com"]
+  },
+  kankanya: {
+    urls: ["https://www.kankanya.me", "https://www.kankanya.cc"]
+  },
+  vivy: {
+    urls: ["https://vivyv.com"]
+  },
+  fktv: {
+    urls: ["https://m.fktv.me", "https://fktv.me"]
+  },
+  aizj: {
+    urls: ["https://www.aizj.pro"]
+  },
+  guazi: {
+    urls: ["https://api.bp7kprw.com/Pc", "https://sdapi.cfxyr5z.com/Pc", "http://sdapi.cfxyr5z.com/Pc", "https://api.yamkxn4.com/Pc"]
+  },
+  keke: {
+    urls: ["https://www.kkys20.com", "https://vres.jzxjlj.com"]
+  },
+  aggduanju: {
+    urls: ["https://freevideo.zqqds.cn", "https://api-store.qmplaylet.com", "https://mbd.baidu.com", "https://new.tianjinzhitongdaohe.com", "https://api.drama.9ddm.com", "https://xifan-api-cn.youlishipin.com", "http://read.api.duodutek.com", "https://sv.baidu.com", "https://api.app.gxshxy.com", "https://djw123.com", "https://minidrama-api.contentchina.com", "https://www.duanju55.com"]
+  },
+  quanwang: {
+    urls: [
+      "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json",
+      "https://api.wsyzy.net/api.php/provide/vod",
+      "https://cj.lziapi.com/api.php/provide/vod",
+      "https://api.1080zyku.com/inc/api_mac10.php",
+      "https://tyyszy.com/api.php/provide/vod/",
+      "https://bfzyapi.com/api.php/provide/vod/",
+      "https://xsd.sdzyapi.com/api.php/provide/vod/",
+      "https://suoniapi.com/api.php/provide/vod/",
+      "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "https://caiji.maotaizy.cc/api.php/provide/vod/",
+      "https://www.huyaapi.com/api.php/provide/vod/",
+      "https://caiji.dbzy.tv/api.php/provide/vod/",
+      "https://dbzy.tv/api.php/provide/vod/",
+      "https://hhzyapi.com/api.php/provide/vod/",
+      "https://cj.rycjapi.com/api.php/provide/vod/",
+      "https://api.ukuapi.com/api.php/provide/vod",
+      "https://ikunzyapi.com/api.php/provide/vod",
+      "https://api.wujinapi.cc/api.php/provide/vod",
+      "https://api.guangsuapi.com/api.php/provide/vod",
+      "https://collect.wolongzyw.com/api.php/provide/vod",
+      "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+      "https://api.wwzy.tv/api.php/provide/vod",
+      "https://m3u8.apiyhzy.com/api.php/provide/vod",
+      "https://api.niuniuzy.me/api.php/provide/vod",
+      "https://api.apibdzy.com/api.php/provide/vod",
+      "https://subocaiji.com/api.php/provide/vod",
+      "https://jinyingzy.com/api.php/provide/vod",
+      "https://sdzyapi.com/api.php/provide/vod",
+      "https://cj.ffzyapi.com/api.php/provide/vod",
+      "https://p2100.net/api.php/provide/vod",
+      "https://mozhuazy.com/api.php/provide/vod",
+      "https://www.mdzyapi.com/api.php/provide/vod",
+      "https://caiji.xgzyapi.com/api.php/provide/vod/",
+      "https://98zy.vip/api.php/provide/vod/",
+      "https://hhzyapi.com/api.php/provide/vod/",
+      "https://cdn.dzzyapi.com/api.php/provide/vod/"
+    ]
+  },
+  ximalaya: {
+    urls: ["https://m.ximalaya.com", "https://api.cenguigui.cn"]
+  },
+  qingting: {
+    urls: ["https://m.qingting.fm", "https://webapi.qtfm.cn", "https://search.qtfm.cn"]
+  },
+  tingyou: {
+    urls: ["https://tingyou.fm", "https://appp.fdhtbz.cn/api/h5/listening", "https://tingyou.fm/listening-api"]
+  },
+  huashijie: {
+    urls: ["https://huashijie.tv"]
+  },
+  getav: {
+    urls: ["https://getav.co"]
+  },
+  yeshe: {
+    urls: ["https://yesheai.com", "https://yeshe.tv", "https://www.yesheai.com", "https://www.yeshe.tv"]
+  },
+  twixive: {
+    urls: ["https://twixive.net"]
+  },
+  heiliao: {
+    urls: ["https://jetyz1.wqbxlomb.cc", "https://51hlws.com"]
+  },
+  chigua: {
+    urls: ["https://51cg1.com"]
+  },
+  duanju: {
+    urls: ["https://7maoduanju.com", "https://jinguoduanju.app", "https://www.yeguodj.com", "https://huangguo.video"],
+    qm: "https://7maoduanju.com",
+    jg: "https://jinguoduanju.app",
+    yg: "https://www.yeguodj.com",
+    hg: "https://huangguo.video"
+  },
+  kissjav: {
+    urls: ["https://kissjav.li"]
+  },
+  chengguo: {
+    urls: ["https://chengguodj.com"]
+  },
+  passcode: {
+    enter: "99",
+    exit: "66"
+  },
   tgsou: {
     tgPic: true,
     count: 0,
@@ -119,8 +230,8 @@ var index_config_default = {
   },
   tgchannel: {
     url: "https://t.me",
-    count: 4,
-    enableImage: true,
+    count: 2,
+    enableImage: false,
     homeChannelUsername: ["tgsearchers7", "douerpan"],
     channelUsername: ["Q66Share", "alyp_TV", "ucpanpan", "ucquark", "tianyirigeng", "hao115", "guaguale115", "ydypzyfx", "tgsearchers6", "NewQuark", "dianyingshare", "XiangxiuNB", "yunpanpan", "kuakeyun", "Quark_Movies", "qixingzhenren", "longzbija", "alyp_4K_Movies", "yunpanshare", "shareAliyun", "alyp_1", "xx123pan"],
     channelRemark: {
@@ -129,7 +240,55 @@ var index_config_default = {
     }
   },
   sites: {
-    list: []
+    list: [
+      {"key": "nodejs_douban", "name": "☘️ 豆瓣", "enable": true},
+      {"key": "nodejs_wanoujuhe", "name": "☁️ 玩偶", "enable": true},
+      {"key": "nodejs_wouniu", "name": "☁️ 蜗牛", "enable": true},
+      {"key": "nodejs_filejin", "name": "☁️ 观影", "enable": true},
+      {"key": "nodejs_jying", "name": "☁️ 聚影", "enable": true},
+      {"key": "nodejs_pansou", "name": "☁️ 盘搜", "enable": true},
+      {"key": "nodejs_tgsou", "name": "☁️ TG搜", "enable": true},
+      {"key": "nodejs_tgchannel", "name": "☁️ TG频道", "enable": true},
+      {"key": "nodejs_pan1", "name": "☁️ 123社区", "enable": true},
+      {"key": "nodejs_123qsxy", "name": "☁️ 123臻藏阁", "enable": true},
+      {"key": "nodejs_guangyaqsxy", "name": "☁️ 光鸭臻影社", "enable": true},
+      {"key": "nodejs_gyweb", "name": "☁️ 观影视界", "enable": true},
+      {"key": "nodejs_lxyy", "name": "☁️ 洛雪聚合", "enable": true},
+      {"key": "nodejs_sm3", "name": "☁️ 久久短剧", "enable": true},
+      {"key": "nodejs_dongpian", "name": "🎬 懂片帝", "enable": true},
+      {"key": "nodejs_duse", "name": "🎬 毒舌电影", "enable": true},
+      {"key": "nodejs_ppnix", "name": "🎬 PPnix", "enable": true},
+      {"key": "nodejs_mogo", "name": "🎬 蘑菇影视", "enable": true},
+      {"key": "nodejs_kankanya", "name": "🎬 看看鸭", "enable": true},
+      {"key": "nodejs_vivy", "name": "🎬 vivy追番", "enable": true},
+      {"key": "nodejs_fktv", "name": "🎬 凡客TV", "enable": true},
+      {"key": "nodejs_aizj", "name": "🎬 爱追剧", "enable": true},
+      {"key": "nodejs_guazi", "name": "🎬 瓜子影视", "enable": true},
+      {"key": "nodejs_keke", "name": "🎬可可影视", "enable": true},
+      {"key": "nodejs_aggduanju", "name": "🎬聚合短剧", "enable": true},
+      {"key": "nodejs_quanwang", "name": "🎬聚合采集", "enable": true},
+      {"key": "nodejs_bili_all", "name": "🎬 哔哩哔哩", "enable": true},
+      {"key": "nodejs_ximalaya", "name": "🎧喜马拉雅", "enable": true},
+      {"key": "nodejs_qingting", "name": "🎧蜻蜓FM", "enable": true},
+      {"key": "nodejs_tingyou", "name": "🎧听友听书", "enable": true},
+      {"key": "nodejs_huashijie", "name": "📺华视界直播", "enable": true},
+      {"key": "nodejs_sharemount", "name": "📦 网盘合集", "enable": true},
+      {"key": "nodejs_mycloud", "name": "⭐️ 我的网盘", "enable": true},
+      {"key": "nodejs_alist_tvbox", "name": "🎬 Alist-TVbox", "enable": true},
+      {"key": "nodejs_dudb", "name": "📁 本地DB", "enable": false},
+      {"key": "nodejs_js", "name": "📦 本地JS", "enable": false},
+      {"key": "nodejs_alist_ceshi", "name": "♻️ Alist 测试", "enable": true},
+      {"key": "nodejs_getav", "name": "🔞GetAV", "enable": true},
+      {"key": "nodejs_yeshe", "name": "🔞夜社短剧", "enable": true},
+      {"key": "nodejs_twixive", "name": "🔞TwiXive", "enable": true},
+      {"key": "nodejs_heiliao", "name": "🔞51黑料", "enable": true},
+      {"key": "nodejs_chigua", "name": "🔞51吃瓜", "enable": true},
+      {"key": "nodejs_duanju", "name": "🔞聚合短剧", "enable": true},
+      {"key": "nodejs_kissjav", "name": "🔞KissJAV", "enable": true},
+      {"key": "nodejs_chengguo", "name": "🔞橙果短剧", "enable": true},
+      {"key": "nodejs_baseset", "name": "⚙️ 配置中心", "enable": true},
+      {"key": "nodejs_push", "name": "🚀 手动推送", "enable": true}
+    ]
   },
   pans: {
     list: []
@@ -143,9 +302,7 @@ var index_config_default = {
   },
   danmu: {
     urls: [
-      { address: "http://127.0.0.1:9321/87654321", name: "内置" },
-      { address: "http://47.107.188.112:6008/87654321", name: "公益1" },
-      { address: "http://ecs.dysobo.cn:9321/87654321", name: "公益2" }
+      { address: "http://127.0.0.1:9321/87654321", name: "内置" }
     ],
     format: "xml",
     autoPush: true,
@@ -182,29 +339,6 @@ var index_config_default = {
     pancheck_enabled: false,
     pancheck_mode: "off"
   },
-  emby: [
-    {
-      name: "embysim服",
-      server: "http://192.168.50.119:8096",
-      username: "emby",
-      password: "1234",
-      deviceName: "Hills Windows",
-      client: "Hills Windows",
-      clientVersion: "0.2.3",
-      enablePlaybackReport: true
-      // 播放进度上报EMBY服务器
-    },
-    {
-      name: "示例",
-      server: "",
-      username: "",
-      password: "",
-      deviceName: "",
-      client: "",
-      clientVersion: "",
-      enablePlaybackReport: false
-    }
-  ],
   live: [
     {
       name: "",
@@ -216,6 +350,7 @@ var index_config_default = {
   ],
   alist: [
     {
+      id: "ceshi",
       name: "测试",
       server: "http://118.122.130.22:5678",
       username: "",
@@ -228,32 +363,6 @@ var index_config_default = {
     token: "",
     custom_classes: ""
   },
-  webdav: [
-    {
-      name: "亿苯正经",
-      server: "https://pan.lm379.cn:443",
-      path: "/dav",
-      username: "public_dav",
-      password: "public",
-      enabled: true
-    },
-    {
-      name: "追番",
-      server: "https://zhuifan.link:443",
-      path: "/dav",
-      username: "zhuifan",
-      password: "zhuifan",
-      enabled: true
-    },
-    {
-      name: "七米兰",
-      server: "https://al.chirmyram.com",
-      path: "/dav",
-      username: "alist",
-      password: "alist",
-      enabled: true
-    }
-  ],
   bilibili: {
     cookie: "",
     classes: ""
