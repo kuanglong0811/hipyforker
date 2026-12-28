@@ -22,6 +22,12 @@
             "url": "http://wangziduoqing.cn/yuan/zb.txt"
         },
         {
+            "name": "央卫XS",
+            "type": 0,
+            "ua": "okhttp/5.3.2",
+            "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/xiaosa/json/iptv.m3u"
+        },
+        {
             "name": "酒店",
             "type": 0,
             "ua": "okhttp/5.3.2",
@@ -438,16 +444,6 @@
             "searchable": 1,
             "quickSearch": 1,
             "timeout": 60
-        },
-        {
-            "key": "New6v",
-            "name": "🍊New6V磁力",
-            "type": 3,
-            "api": "csp_New6v",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://www.xb6v.com"
         },
         {
             "key": "美",
@@ -943,16 +939,16 @@
             "api": "./py/看看鸭.py"
         },
         {
-            "key": "麻花影视2",
-            "name": "🌯麻花影视2",
+            "key": "麻花影院",
+            "name": "🌯麻花影院",
             "type": 3,
-            "api": "./py/麻花影视.py"
+            "api": "./py/麻花影院.py"
         },
         {
-            "key": "欧洲影院",
-            "name": "💡欧洲影院",
+            "key": "可可影视",
+            "name": "💡可可影视",
             "type": 3,
-            "api": "./py/欧洲影院.py"
+            "api": "./py/可可影视.py"
         },
         {
             "key": "电影侠",
@@ -961,10 +957,10 @@
             "api": "./py/电影侠.py"
         },
         {
-            "key": "首映网",
-            "name": "💡首映网",
+            "key": "美丽影视",
+            "name": "💡美丽影视",
             "type": 3,
-            "api": "./py/首映网.py"
+            "api": "./py/美丽影视.py"
         },
         {
             "key": "兔岛影院",
@@ -1523,6 +1519,15 @@
             }
         },
         {
+            "key": "看么",
+            "name": "🍊看么影视",
+            "type": 3,
+            "api": "csp_KanJuMe",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        },
+        {
             "key": "咕噜",
             "name": "🌾咕噜影视1",
             "type": 3,
@@ -1782,13 +1787,6 @@
                 "排序": "时间&人气&评分",
                 "排序值": "time&hits&score"
             }
-        },
-        {
-            "key": "华数",
-            "name": "🥇华数影视",
-            "type": 3,
-            "api": "./py/华数.py",
-            "changeable": 1
         },
         {
             "key": "py_文才",
@@ -34235,19 +34233,6 @@
             "name": "🌟星芽短剧",
             "type": 3,
             "api": "csp_ShortXingya",
-            "genre": "shortdrama"
-        },
-        {
-            "key": "果果短剧",
-            "name": "🍎果果短剧",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "ext": {
-                "请求头": "User-Agent$MOBILE_UA",
-                "编码": "UTF-8",
-                "分类": "重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
-                "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
-            },
             "genre": "shortdrama"
         },
         {

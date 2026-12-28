@@ -105,6 +105,12 @@ var index_config_default = {
   dongpian: {
     urls: ["https://dongpian10.com", "https://dongpiandi.ai"]
   },
+  hdmoli: {
+    urls: ["https://www.hdmoli.com", "https://www.hdmoli.pro"]
+  },
+  dy6v: {
+    urls: ["https://www.6vdy.org", "https://www.xb6v.com"]
+  },
   lxyy: {
     urls: ["https://tv.lxyy.club"]
   },
@@ -114,14 +120,23 @@ var index_config_default = {
   ppnix: {
     urls: ["https://www.ppnix.com"]
   },
+  kvms: {
+    urls: ["https://www.4kvms.com"]
+  },
   mogo: {
     urls: ["https://www.5o5k.com"]
+  },
+  cuptgr: {
+    urls: ["https://cuptgr.com"]
   },
   kankanya: {
     urls: ["https://www.kankanya.me", "https://www.kankanya.cc"]
   },
   vivy: {
     urls: ["https://vivyv.com"]
+  },
+  xgcartoon: {
+    urls: ["https://www.xgcartoon.com"]
   },
   fktv: {
     urls: ["https://m.fktv.me", "https://fktv.me"]
@@ -132,8 +147,23 @@ var index_config_default = {
   guazi: {
     urls: ["https://api.bp7kprw.com/Pc", "https://sdapi.cfxyr5z.com/Pc", "http://sdapi.cfxyr5z.com/Pc", "https://api.yamkxn4.com/Pc"]
   },
+  hanxiaoquan: {
+    urls: ["https://hanxiaoquan.hanju.workers.dev"]
+  },
+  bahao: {
+    urls: ["https://www.bahaotv.com"]
+  },
+  dbku: {
+    urls: ["https://www.dbku.tv"]
+  },
   keke: {
     urls: ["https://www.kkys20.com", "https://vres.jzxjlj.com"]
+  },
+  movtor: {
+    urls: ["https://vipmov.cc"]
+  },
+  yhmanju: {
+    urls: ["https://yhmanju.com"]
   },
   aggduanju: {
     urls: ["https://freevideo.zqqds.cn", "https://api-store.qmplaylet.com", "https://mbd.baidu.com", "https://new.tianjinzhitongdaohe.com", "https://api.drama.9ddm.com", "https://xifan-api-cn.youlishipin.com", "http://read.api.duodutek.com", "https://sv.baidu.com", "https://api.app.gxshxy.com", "https://djw123.com", "https://minidrama-api.contentchina.com", "https://www.duanju55.com"]
@@ -187,33 +217,47 @@ var index_config_default = {
   tingyou: {
     urls: ["https://tingyou.fm", "https://appp.fdhtbz.cn/api/h5/listening", "https://tingyou.fm/listening-api"]
   },
+  kanqiu9580: {
+    urls: ["https://www.9580.cc"]
+  },
   huashijie: {
     urls: ["https://huashijie.tv"]
   },
   getav: {
     urls: ["https://getav.co"]
   },
-  yeshe: {
-    urls: ["https://yesheai.com", "https://yeshe.tv", "https://www.yesheai.com", "https://www.yeshe.tv"]
-  },
   twixive: {
     urls: ["https://twixive.net"]
-  },
-  heiliao: {
-    urls: ["https://jetyz1.wqbxlomb.cc", "https://51hlws.com"]
   },
   chigua: {
     urls: ["https://51cg1.com"]
   },
-  duanju: {
-    urls: ["https://7maoduanju.com", "https://jinguoduanju.app", "https://www.yeguodj.com", "https://huangguo.video"],
-    qm: "https://7maoduanju.com",
-    jg: "https://jinguoduanju.app",
-    yg: "https://www.yeguodj.com",
-    hg: "https://huangguo.video"
+  porncgw: {
+    urls: ["https://porncgw.com"]
   },
-  kissjav: {
-    urls: ["https://kissjav.li"]
+  xhongyan: {
+    urls: ["https://xhongyan.com"]
+  },
+  xvideos: {
+    urls: ["https://www.xvideos.com"]
+  },
+  av18: {
+    urls: ["https://18av.mm-cg.com"]
+  },
+  porn87: {
+    urls: ["https://porn87.com", "https://porn87.tv"]
+  },
+  goodav: {
+    urls: ["https://goodav17.com"]
+  },
+  rouvideo: {
+    urls: ["https://rou.video"]
+  },
+  madou: {
+    urls: ["https://madou.club", "https://dash.madou.club"]
+  },
+  pinksnake: {
+    urls: ["https://pinksnake.cc"]
   },
   chengguo: {
     urls: ["https://chengguodj.com"]
@@ -242,6 +286,8 @@ var index_config_default = {
   sites: {
     list: [
       {"key": "nodejs_douban", "name": "☘️ 豆瓣", "enable": true},
+      {"key": "nodejs_baseset", "name": "⚙️ 配置中心", "enable": true},
+      {"key": "nodejs_261228", "name": "📅 261228", "enable": true},
       {"key": "nodejs_wanoujuhe", "name": "☁️ 玩偶", "enable": true},
       {"key": "nodejs_wouniu", "name": "☁️ 蜗牛", "enable": true},
       {"key": "nodejs_filejin", "name": "☁️ 观影", "enable": true},
@@ -254,39 +300,54 @@ var index_config_default = {
       {"key": "nodejs_guangyaqsxy", "name": "☁️ 光鸭臻影社", "enable": true},
       {"key": "nodejs_gyweb", "name": "☁️ 观影视界", "enable": true},
       {"key": "nodejs_lxyy", "name": "☁️ 洛雪聚合", "enable": true},
+      {"key": "nodejs_hdmoli", "name": "☁️ HDmoli", "enable": true},
+      {"key": "nodejs_dy6v", "name": "☁️ 6v电影", "enable": true},
       {"key": "nodejs_sm3", "name": "☁️ 久久短剧", "enable": true},
       {"key": "nodejs_dongpian", "name": "🎬 懂片帝", "enable": true},
       {"key": "nodejs_duse", "name": "🎬 毒舌电影", "enable": true},
       {"key": "nodejs_ppnix", "name": "🎬 PPnix", "enable": true},
+      {"key": "nodejs_kvms", "name": "🎬 4K影视", "enable": true},
       {"key": "nodejs_mogo", "name": "🎬 蘑菇影视", "enable": true},
+      {"key": "nodejs_cuptgr", "name": "🎬 茶杯虎", "enable": true},
       {"key": "nodejs_kankanya", "name": "🎬 看看鸭", "enable": true},
       {"key": "nodejs_vivy", "name": "🎬 vivy追番", "enable": true},
+      {"key": "nodejs_xgcartoon", "name": "🎬 西瓜卡通", "enable": true},
       {"key": "nodejs_fktv", "name": "🎬 凡客TV", "enable": true},
       {"key": "nodejs_aizj", "name": "🎬 爱追剧", "enable": true},
       {"key": "nodejs_guazi", "name": "🎬 瓜子影视", "enable": true},
-      {"key": "nodejs_keke", "name": "🎬可可影视", "enable": true},
-      {"key": "nodejs_aggduanju", "name": "🎬聚合短剧", "enable": true},
-      {"key": "nodejs_quanwang", "name": "🎬聚合采集", "enable": true},
+      {"key": "nodejs_keke", "name": "🎬 可可影视", "enable": true},
+      {"key": "nodejs_movtor", "name": "🎬 Movtor", "enable": true},
+      {"key": "nodejs_dbku", "name": "🎬 独播库", "enable": true},
+      {"key": "nodejs_bahao", "name": "🎬 八号影视", "enable": true},
+      {"key": "nodejs_hanxiaoquan", "name": "🎬 韩小圈", "enable": true},
+      {"key": "nodejs_yhmanju", "name": "🎬 樱花漫剧", "enable": true},
+      {"key": "nodejs_aggduanju", "name": "🎬 聚合短剧", "enable": true},
+      {"key": "nodejs_quanwang", "name": "🎬 聚合采集", "enable": true},
       {"key": "nodejs_bili_all", "name": "🎬 哔哩哔哩", "enable": true},
-      {"key": "nodejs_ximalaya", "name": "🎧喜马拉雅", "enable": true},
-      {"key": "nodejs_qingting", "name": "🎧蜻蜓FM", "enable": true},
-      {"key": "nodejs_tingyou", "name": "🎧听友听书", "enable": true},
-      {"key": "nodejs_huashijie", "name": "📺华视界直播", "enable": true},
+      {"key": "nodejs_ximalaya", "name": "🎧 喜马拉雅", "enable": true},
+      {"key": "nodejs_qingting", "name": "🎧 蜻蜓FM", "enable": true},
+      {"key": "nodejs_tingyou", "name": "🎧 听友听书", "enable": true},
+      {"key": "nodejs_huashijie", "name": "📺 华视界直播", "enable": true},
+      {"key": "nodejs_kanqiu9580", "name": "⚽ 9580看球", "enable": true},
       {"key": "nodejs_sharemount", "name": "📦 网盘合集", "enable": true},
       {"key": "nodejs_mycloud", "name": "⭐️ 我的网盘", "enable": true},
       {"key": "nodejs_alist_tvbox", "name": "🎬 Alist-TVbox", "enable": true},
       {"key": "nodejs_dudb", "name": "📁 本地DB", "enable": false},
       {"key": "nodejs_js", "name": "📦 本地JS", "enable": false},
       {"key": "nodejs_alist_ceshi", "name": "♻️ Alist 测试", "enable": true},
-      {"key": "nodejs_getav", "name": "🔞GetAV", "enable": true},
-      {"key": "nodejs_yeshe", "name": "🔞夜社短剧", "enable": true},
-      {"key": "nodejs_twixive", "name": "🔞TwiXive", "enable": true},
-      {"key": "nodejs_heiliao", "name": "🔞51黑料", "enable": true},
-      {"key": "nodejs_chigua", "name": "🔞51吃瓜", "enable": true},
-      {"key": "nodejs_duanju", "name": "🔞聚合短剧", "enable": true},
-      {"key": "nodejs_kissjav", "name": "🔞KissJAV", "enable": true},
-      {"key": "nodejs_chengguo", "name": "🔞橙果短剧", "enable": true},
-      {"key": "nodejs_baseset", "name": "⚙️ 配置中心", "enable": true},
+      {"key": "nodejs_twixive", "name": "🔞 TwiXive", "enable": true},
+      {"key": "nodejs_getav", "name": "🔞 GetAV", "enable": true},
+      {"key": "nodejs_chigua", "name": "🔞 51吃瓜", "enable": true},
+      {"key": "nodejs_chengguo", "name": "🔞 橙果短剧", "enable": true},
+      {"key": "nodejs_pinksnake", "name": "🔞 粉蛇短视频", "enable": true},
+      {"key": "nodejs_madou", "name": "🔞 麻豆社", "enable": true},
+      {"key": "nodejs_rouvideo", "name": "🔞 肉视频", "enable": true},
+      {"key": "nodejs_porncgw", "name": "🔞 porn吃瓜网", "enable": true},
+      {"key": "nodejs_xhongyan", "name": "🔞 X红颜", "enable": true},
+      {"key": "nodejs_xvideos", "name": "🔞 XVideos", "enable": true},
+      {"key": "nodejs_av18", "name": "🔞 18AV", "enable": true},
+      {"key": "nodejs_porn87", "name": "🔞 Porn87", "enable": true},
+      {"key": "nodejs_goodav", "name": "🔞 正妹AV", "enable": true},
       {"key": "nodejs_push", "name": "🚀 手动推送", "enable": true}
     ]
   },
