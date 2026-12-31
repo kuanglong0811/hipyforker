@@ -4,6 +4,10 @@ on:
   schedule: 
     - cron: '0 0 * * *' 
   workflow_dispatch: 
+
+permissions:
+  contents: write
+  actions: write
  
 env: 
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true 
@@ -18,7 +22,7 @@ jobs:
  
     steps: 
       - name: Checkout default branch 
-        uses: actions/checkout@v4 
+        uses: actions/checkout@v5 
  
       - name: Set up Git config 
         run: | 
@@ -34,6 +38,17 @@ jobs:
           git reset --hard origin/$DEFAULT_BRANCH 
           git clean -fdx 
  
+      - name: Preserve user py dirs
+        run: |
+          mkdir -p /tmp/preserve-user-py
+          for d in jaychouqq/yingshi/py9 jaychouqq/yingshi/py9ok; do
+            if [ -d "$d" ]; then
+              mkdir -p "/tmp/preserve-user-py/$(dirname "$d")"
+              cp -a "$d" "/tmp/preserve-user-py/$d"
+              echo "已备份 $d"
+            fi
+          done
+
       - name: Fetch subprojects（已修复 submodule） 
         run: | 
           echo "==== 开始同步仓库 ====" 
@@ -84,6 +99,17 @@ jobs:
             rm -rf temp-"$name" 
           done 
  
+      - name: Restore user py dirs
+        run: |
+          for d in jaychouqq/yingshi/py9 jaychouqq/yingshi/py9ok; do
+            if [ -d "/tmp/preserve-user-py/$d" ]; then
+              rm -rf "$d"
+              mkdir -p "$(dirname "$d")"
+              cp -a "/tmp/preserve-user-py/$d" "$d"
+              echo "已恢复 $d"
+            fi
+          done
+
       - name: Sync DustinWin _posts 
         run: | 
           rm -rf temp-dustinwin 
