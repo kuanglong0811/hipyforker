@@ -24,7 +24,7 @@ except Exception:
 HOST = "https://myds.momo.xx.kg/box/"
 UA = ("Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36")
-SKIP_GROUPS = {"自定义源", "testtmp1", "testtmp2", "testtmp3", "我的源"}
+SKIP_GROUPS = {"自定义源", "testtmp1", "testtmp2", "testtmp3", "我的源", "秘密花园", "VIP点播"}
 PAGE_SIZE = 60
 
 
@@ -149,10 +149,8 @@ class Spider(BaseSpider):
 
     def _groups(self):
         groups, _ = self._load()
-        locked = [g for g in groups if g.get("locked")]
-        normal = [g for g in groups
-                  if not g.get("locked") and g.get("name") not in SKIP_GROUPS]
-        return normal + locked
+        return [g for g in groups
+                if not g.get("locked") and g.get("name") not in SKIP_GROUPS]
 
     def _channels_of(self, gid):
         groups, channels = self._load()
